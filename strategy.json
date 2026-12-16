@@ -1,0 +1,11 @@
+{
+  "isolated_honor": 0,
+  "isolated_terminal": 1,
+  "isolated_middle": 2,
+  "gap": 3,
+  "neighbor": 5,
+  "pair": 7,
+  "triplet": 9,
+  "value_honor_pair": 3,
+  "red_bonus": 2
+}
