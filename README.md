@@ -1,6 +1,6 @@
 # 清澄高校麻將社 · Singleplayer riichi mahjong
 
-One human (P1) plays an East-only match against three bots. All four seats start at 12,000 points. The three entry points share one engine. Entering the same seed and making the same decisions reproduces a game across all three interfaces.
+One player (P1) plays an East-only match against three bots. All four seats start at 12,000 points. The three entry points share one engine. Entering the same seed and making the same decisions reproduces a game across all three interfaces.
 
 ## Run
 
